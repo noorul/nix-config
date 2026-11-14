@@ -18,7 +18,12 @@ in
   # startup. Without home-manager's own programs.zsh managing ~/.zshenv,
   # nothing sources /etc/profiles/per-user/${username}/etc/profile.d/hm-session-vars.sh,
   # so those variables are generated but never actually exported anywhere.
-  programs.zsh.enable = true;
+  programs.zsh = {
+    enable = true;
+    enableCompletion = true;
+    autosuggestion.enable = true;
+    syntaxHighlighting.enable = true;
+  };
 
   home.username = username;
   home.homeDirectory = "/Users/${username}";
