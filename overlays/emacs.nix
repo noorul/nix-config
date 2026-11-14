@@ -36,13 +36,19 @@ final: prev: {
         # to apply against our diverged emacs-31 branch checkout (hunks
         # don't match).
         #
-        # emacs31 itself now also carries a backport (CVE-2024-53920.patch)
-        # fetched against the 31.1 release tarball. Our pinned emacs-src
-        # revision is a later trunk commit that already contains that fix
-        # upstream, so re-applying the backport fails with "Reversed (or
-        # previously applied) patch detected" -- drop it by name.
+        # emacs31 itself now also carries backports (CVE-*.patch) fetched
+        # against the 31.1 release tarball. Our pinned emacs-src revision is
+        # a later branch commit that already contains those fixes upstream,
+        # so re-applying them fails with "Reversed (or previously applied)
+        # patch detected" -- drop them by name.
         patches =
-          (builtins.filter (p: (p.name or "") != "CVE-2024-53920.patch") attrs.patches)
+          (builtins.filter (
+            p:
+            !(builtins.elem (p.name or "") [
+              "CVE-2024-53920.patch"
+              "CVE-2026-108976.patch"
+            ])
+          ) attrs.patches)
           ++ prev.lib.optionals prev.stdenv.hostPlatform.isDarwin [ ./emacs/patches/nsthread.patch ];
 
         # Native comp's extra load commands need more headerpad room to
