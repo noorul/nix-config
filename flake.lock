@@ -57,17 +57,17 @@
     "emacs-src": {
       "flake": false,
       "locked": {
-        "lastModified": 1793705811,
-        "narHash": "sha256-WMXAXVZJrQZJxNzL4AcRMTf2s9KeGlVDe8hesr/OIY0=",
+        "lastModified": 1794530015,
+        "narHash": "sha256-UgzKlfd+4MfaDdhxe5hvADRSsDFC23DXmpaceQe4pg0=",
         "owner": "emacs-mirror",
         "repo": "emacs",
-        "rev": "ebb6540fc5e4e1df3cdb0f66b8c79ef17e447953",
+        "rev": "a2d49cab4db0c498cca73026e1e178503bc8eef1",
         "type": "github"
       },
       "original": {
         "owner": "emacs-mirror",
         "repo": "emacs",
-        "rev": "ebb6540fc5e4e1df3cdb0f66b8c79ef17e447953",
+        "rev": "a2d49cab4db0c498cca73026e1e178503bc8eef1",
         "type": "github"
       }
     },

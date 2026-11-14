@@ -22,7 +22,7 @@
     # that fingerprint -- and therefore the eln-cache -- stable across
     # ordinary rebuilds. Bump this rev deliberately when you want to update.
     emacs-src = {
-      url = "github:emacs-mirror/emacs/ebb6540fc5e4e1df3cdb0f66b8c79ef17e447953";
+      url = "github:emacs-mirror/emacs/a2d49cab4db0c498cca73026e1e178503bc8eef1";
       flake = false;
     };
 
