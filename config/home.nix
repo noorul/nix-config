@@ -41,6 +41,7 @@ in
     "/opt/homebrew/sbin"
     # Where `npm install -g` puts its binaries; see NPM_CONFIG_PREFIX below.
     "${config.home.homeDirectory}/.npm-global/bin"
+    "${config.home.homeDirectory}/github.com/noorul/notebook/bin"
   ];
 
   home.sessionVariables = {

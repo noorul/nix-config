@@ -73,6 +73,7 @@
         greedy = true;
       }
       "docker-desktop"
+      "unsloth"
       "vlc"
     ];
   };
